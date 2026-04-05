@@ -1,0 +1,37 @@
+body {
+  margin:0;
+  height:100vh;
+  background: linear-gradient(to bottom, #ffc0cb, #ffdee8);
+  display:flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  overflow: hidden;
+}
+
+.lluvia { position:fixed; top:0; left:0; width:100%; height:100%; pointer-events:none; overflow:hidden; }
+.petalo { position:absolute; top:-50px; font-size:24px; animation:caer linear infinite; }
+@keyframes caer { to { transform: translateY(100vh); } }
+
+h1 { font-size:36px; margin-top:50px; color:#333; text-align:center; }
+
+#giftImage { width:200px; cursor:pointer; margin:50px auto; transition:0.3s; }
+#giftImage:hover { transform: scale(1.1); }
+
+.cartas-container { display:none; flex-direction: row; justify-content: center; gap: 30px; margin-top: 50px; }
+.carta-opcion { display: flex; flex-direction: column; align-items: center; cursor: pointer; }
+.carta-opcion p { margin-top: 10px; font-size: 18px; font-weight: bold; color:#333; }
+
+.carta-img { width:150px; transition: transform 0.3s; }
+.carta-img:hover { transform: scale(1.1); }
+
+#btnMusica {
+  margin-top:20px;
+  padding:10px 20px;
+  border-radius:10px;
+  border:2px solid #333;
+  background-color:#fff0f5;
+  cursor:pointer;
+}
+#btnMusica:hover { background-color:#ff66b2; color:white; }

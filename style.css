@@ -1,0 +1,28 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(to bottom, #ffc0cb, #ffdee8);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  overflow: hidden;
+}
+
+.flor { width: 200px; height: auto; animation: flotar 3s infinite ease-in-out; }
+@keyframes flotar { 0% {transform:translateY(0);} 50%{transform:translateY(-15px);} 100%{transform:translateY(0);} }
+
+h1 { margin:20px; font-size:30px; color:#333; text-align:center; transition:0.3s; }
+
+.botones { display:flex; gap:30px; margin-top:20px; }
+.btn { border:2px solid black; padding:15px 30px; font-size:18px; cursor:pointer; background:white; transition:0.3s; }
+.yes:hover { background:#4da6ff; color:white; }
+.no:hover { background:#ff66b2; color:white; }
+
+.lluvia { position:fixed; top:0; left:0; width:100%; height:100%; pointer-events:none; overflow:hidden; }
+.petalo { position:absolute; top:-50px; font-size:24px; animation:caer linear infinite; }
+@keyframes caer { to { transform: translateY(100vh); } }
+
+#mensajeFinal { font-size:24px; color:#333; cursor:pointer; transition:0.3s; text-align:center; margin-top:20px; }
+#mensajeFinal:hover { color:#4da6ff; }
